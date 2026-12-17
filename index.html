@@ -145,12 +145,11 @@
                         <span>LARPFIT</span>
                         <span class="winter-badge text-[8px] sm:text-[10px] px-1.5 sm:px-2 py-0.5 rounded text-sky-200 font-bold tracking-wider">WINTER ARCHIVE</span>
                     </h1>
-                    <p class="text-[11px] sm:text-xs text-gray-400 font-medium mt-1 truncate">Футболки & Кастом Зипки</p>
+                    <p class="text-[11px] sm:text-xs text-gray-400 font-medium mt-1 truncate">Футболки, Свитшоты, Худи & Кастом Зипки</p>
                 </div>
             </a>
 
             <div class="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
-                <!-- Компактные соцсети в шапке -->
                 <div class="hidden md:flex items-center gap-1.5 mr-1">
                     <a href="https://www.instagram.com/larpfit1?avpt=MXM5ajVkZXhtbzY0ag%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" title="Instagram @larpfit1" aria-label="Instagram @larpfit1" class="w-10 h-10 rounded-xl bg-[#0e1114] hover:bg-[#171c22] border border-sky-200/15 hover:border-sky-200/40 text-gray-300 hover:text-white flex items-center justify-center transition-all">
                         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -185,7 +184,6 @@
     <!-- 3. Главный зимний баннер LARPFIT ARCHIVE -->
     <section class="max-w-6xl mx-auto px-3 sm:px-4 mt-6 sm:mt-7 relative z-10">
         <div class="frost-panel border bg-gradient-to-br from-[#0c1015]/95 via-[#0a0a0a]/95 to-[#090d12]/95 backdrop-blur-md p-4 sm:p-7 rounded-2xl flex flex-col lg:flex-row justify-between items-start lg:items-center gap-5 sm:gap-6 relative overflow-hidden">
-            <!-- Ледяной блик в углу баннера -->
             <div class="pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full bg-sky-400/10 blur-3xl"></div>
 
             <div class="flex items-start sm:items-center gap-4 sm:gap-5 relative z-10 min-w-0">
@@ -215,8 +213,8 @@
                     <span>Открыть чат для заказа</span>
                 </a>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2">
-                    <button type="button" onclick="openSizeGuide()" class="border border-sky-200/20 bg-[#101419] hover:bg-[#171d24] hover:border-sky-200/40 active:scale-95 text-gray-200 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-all">
-                        <span>📏 Размерная сетка (S-2XL)</span>
+                    <button type="button" onclick="openSizeGuide('tshirts')" class="border border-sky-200/20 bg-[#101419] hover:bg-[#171d24] hover:border-sky-200/40 active:scale-95 text-gray-200 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-all">
+                        <span>📏 Размерная сетка (XS-2XL)</span>
                     </button>
                     <a href="https://www.instagram.com/larpfit1?avpt=MXM5ajVkZXhtbzY0ag%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="border border-sky-200/20 bg-[#101419] hover:bg-[#171d24] hover:border-sky-200/40 active:scale-95 text-sky-200 hover:text-white px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-all">
                         <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -233,19 +231,25 @@
 
     <!-- 4. Рабочая панель фильтрации -->
     <section class="max-w-6xl mx-auto px-3 sm:px-4 mt-7 sm:mt-8 mb-7 sm:mb-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3.5 border-b border-sky-200/10 pb-4 relative z-10">
-        <div class="grid grid-cols-3 sm:flex gap-2 sm:gap-2.5 w-full sm:w-auto" id="filter-bar">
-            <button type="button" onclick="setCategoryFilter('all')" id="filter-all" class="filter-btn px-2.5 sm:px-5 py-2.5 rounded-xl bg-white text-black border border-white text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
-                Все (<span id="count-all">8</span>)
+        <div class="flex flex-wrap gap-2 sm:gap-2.5 w-full sm:w-auto" id="filter-bar">
+            <button type="button" onclick="setCategoryFilter('all')" id="filter-all" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl bg-white text-black border border-white text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
+                Все (<span id="count-all">11</span>)
             </button>
-            <button type="button" onclick="setCategoryFilter('tshirts')" id="filter-tshirts" class="filter-btn px-2.5 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
+            <button type="button" onclick="setCategoryFilter('tshirts')" id="filter-tshirts" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
                 Футболки (<span id="count-tshirts">7</span>)
             </button>
-            <button type="button" onclick="setCategoryFilter('zips')" id="filter-zips" class="filter-btn px-2.5 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
+            <button type="button" onclick="setCategoryFilter('sweatshirts')" id="filter-sweatshirts" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
+                Свитшоты (<span id="count-sweatshirts">2</span>)
+            </button>
+            <button type="button" onclick="setCategoryFilter('hoodies')" id="filter-hoodies" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
+                Худи (<span id="count-hoodies">1</span>)
+            </button>
+            <button type="button" onclick="setCategoryFilter('zips')" id="filter-zips" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
                 Зипки (<span id="count-zips">1</span>)
             </button>
         </div>
         <div class="text-[11px] sm:text-xs font-bold text-gray-500 uppercase tracking-widest">
-            Позиций в каталоге: <span id="visible-count" class="text-white">8</span>
+            Позиций в каталоге: <span id="visible-count" class="text-white">11</span>
         </div>
     </section>
 
@@ -288,19 +292,18 @@
                 </div>
             </div>
 
-            <!-- Горизонтальная лента отзывов -->
             <div id="reviews-carousel" class="flex gap-3.5 sm:gap-4 overflow-x-auto scrollbar-hide scroll-smooth pb-1"></div>
         </div>
     </section>
 
-    <!-- 5.2 FAQ Аккордеон (Доставка, Оплата, Уход, Предзаказ & Новогодняя акция / Рефералка) -->
+    <!-- 5.2 FAQ Аккордеон -->
     <section class="max-w-6xl mx-auto px-3 sm:px-4 mt-12 relative z-10" id="faq-section">
+        <div class="mb-5">
             <span class="text-[10px] font-bold text-sky-300/70 tracking-[0.2em] uppercase">WINTER INFO & CONDITIONS</span>
             <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight mt-1">Условия заказа и FAQ</h2>
         </div>
 
         <div class="space-y-3" id="faq-list">
-            <!-- FAQ 1: Доставка и отправка -->
             <div class="border border-[#1f2428] bg-[#0a0a0a]/95 rounded-2xl overflow-hidden transition-colors hover:border-sky-200/25">
                 <button type="button" onclick="toggleFaq(0)" class="w-full px-5 sm:px-6 py-4 sm:py-5 flex items-center justify-between gap-4 text-left">
                     <span class="text-sm sm:text-base font-bold text-white">Доставка и отправка (Украина & ЕС)</span>
@@ -316,7 +319,6 @@
                 </div>
             </div>
 
-            <!-- FAQ 2: Предзаказ кастома LAST SHOT ZIP -->
             <div class="border border-[#1f2428] bg-[#0a0a0a]/95 rounded-2xl overflow-hidden transition-colors hover:border-sky-200/25">
                 <button type="button" onclick="toggleFaq(1)" class="w-full px-5 sm:px-6 py-4 sm:py-5 flex items-center justify-between gap-4 text-left">
                     <span class="text-sm sm:text-base font-bold text-white">Предзаказ кастома LAST SHOT ZIP (1 of 1)</span>
@@ -332,10 +334,9 @@
                 </div>
             </div>
 
-            <!-- FAQ 3: Рекомендации по уходу -->
             <div class="border border-[#1f2428] bg-[#0a0a0a]/95 rounded-2xl overflow-hidden transition-colors hover:border-sky-200/25">
                 <button type="button" onclick="toggleFaq(2)" class="w-full px-5 sm:px-6 py-4 sm:py-5 flex items-center justify-between gap-4 text-left">
-                    <span class="text-sm sm:text-base font-bold text-white">Рекомендации по уходу за футболками и кастомной зипкой</span>
+                    <span class="text-sm sm:text-base font-bold text-white">Рекомендации по уходу за одеждой</span>
                     <span id="faq-icon-2" class="w-8 h-8 rounded-lg bg-[#111418] border border-sky-200/15 flex items-center justify-center text-gray-400 transition-transform duration-200 flex-shrink-0">
                         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                             <path d="M12 5v14M5 12h14"/>
@@ -343,12 +344,11 @@
                     </span>
                 </button>
                 <div id="faq-body-2" class="hidden px-5 sm:px-6 pb-5 pt-0 text-xs sm:text-sm text-gray-400 leading-relaxed border-t border-[#161a1e]">
-                    <p class="pt-4"><span class="text-white font-semibold">Футболки:</span> для того чтобы нанесение служило дольше, рекомендуем стирать изделие при температуре до <span class="text-white font-semibold">30–40°C</span>, вывернув его наизнанку, и <span class="text-white font-semibold">не гладить непосредственно по принту</span>.</p>
+                    <p class="pt-4"><span class="text-white font-semibold">Футболки, свитшоты и худи:</span> чтобы нанесение служило дольше, рекомендуем стирать изделие при температуре до <span class="text-white font-semibold">30–40°C</span>, вывернув его наизнанку, и <span class="text-white font-semibold">не гладить непосредственно по принту</span>.</p>
                     <p class="mt-2"><span class="text-white font-semibold">Кастомная зипка с акрилом:</span> деликатная стирка наизнанку при температуре до <span class="text-white font-semibold">30°C</span> без отбеливателей и сушки в барабане, <span class="text-white font-semibold">не гладить по рисунку</span>.</p>
                 </div>
             </div>
 
-            <!-- FAQ 4: Новогодняя акция и реферальная программа -->
             <div class="border border-[#1f2428] bg-[#0a0a0a]/95 rounded-2xl overflow-hidden transition-colors hover:border-sky-200/25">
                 <button type="button" onclick="toggleFaq(3)" class="w-full px-5 sm:px-6 py-4 sm:py-5 flex items-center justify-between gap-4 text-left">
                     <span class="text-sm sm:text-base font-bold text-white">❄️ Новогодняя акция и реферальная программа</span>
@@ -366,7 +366,7 @@
         </div>
     </section>
 
-    <!-- 5.3 Archive Footer в зимнем стиле со всеми 4 ссылками -->
+    <!-- 5.3 Archive Footer -->
     <footer class="max-w-6xl mx-auto px-4 mt-16 relative z-10">
         <div class="frost-panel border bg-gradient-to-b from-[#0b0e12] to-[#080808] rounded-2xl p-6 sm:p-8">
             <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 pb-6 border-b border-sky-200/10">
@@ -378,12 +378,11 @@
                         <div class="text-lg font-black tracking-tighter uppercase flex items-center gap-2">
                             LARPFIT <span class="winter-badge text-[10px] px-2 py-0.5 rounded text-sky-200 font-bold">WINTER ARCHIVE</span>
                         </div>
-                        <p class="text-xs text-gray-400 mt-0.5">Лимитированные дропы • Футболки & Кастом Зипки</p>
+                        <p class="text-xs text-gray-400 mt-0.5">Лимитированные дропы • Футболки, Свитшоты, Худи & Кастом Зипки</p>
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:flex lg:flex-wrap gap-2.5 w-full lg:w-auto">
-                    <!-- 1. Telegram канал -->
                     <a href="https://t.me/larpfit" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-[#101419] hover:bg-[#171d24] border border-sky-200/15 hover:border-sky-200/40 text-xs font-bold text-white flex items-center justify-center gap-2 transition-all">
                         <svg class="w-4 h-4 text-[#24A1DE]" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
@@ -391,7 +390,6 @@
                         <span>Telegram (@larpfit)</span>
                     </a>
 
-                    <!-- 2. Instagram -->
                     <a href="https://www.instagram.com/larpfit1?avpt=MXM5ajVkZXhtbzY0ag%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-[#101419] hover:bg-[#171d24] border border-sky-200/15 hover:border-sky-200/40 text-xs font-bold text-white flex items-center justify-center gap-2 transition-all">
                         <svg class="w-4 h-4 text-sky-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
@@ -401,7 +399,6 @@
                         <span>Instagram (@larpfit1)</span>
                     </a>
 
-                    <!-- 3. TikTok -->
                     <a href="https://www.tiktok.com/@larpfit1" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-[#101419] hover:bg-[#171d24] border border-sky-200/15 hover:border-sky-200/40 text-xs font-bold text-white flex items-center justify-center gap-2 transition-all">
                         <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/>
@@ -409,7 +406,6 @@
                         <span>TikTok (@larpfit1)</span>
                     </a>
 
-                    <!-- 4. Менеджер для заказа -->
                     <a href="https://t.me/plastelin15" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-[#24A1DE] hover:bg-[#1d8ec5] text-xs font-bold text-white flex items-center justify-center gap-2 transition-all shadow-md shadow-[#24A1DE]/20">
                         <span>Заказ: @plastelin15</span>
                     </a>
@@ -438,13 +434,19 @@
             </div>
 
             <div class="p-5 sm:p-7 overflow-y-auto">
-                <!-- Переключатель вкладок Футболки / Зипки -->
-                <div class="grid grid-cols-2 gap-2 p-1.5 rounded-xl bg-[#101419] border border-[#222830] mb-6">
-                    <button type="button" id="size-tab-tshirts" onclick="switchSizeTab('tshirts')" class="py-2.5 px-3 rounded-lg bg-white text-black text-xs sm:text-sm font-bold transition-all">
-                        Футболки S–2XL
+                <!-- Переключатель вкладок -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 p-1.5 rounded-xl bg-[#101419] border border-[#222830] mb-6">
+                    <button type="button" id="size-tab-tshirts" onclick="switchSizeTab('tshirts')" class="py-2 px-2 rounded-lg bg-white text-black text-xs font-bold transition-all">
+                        Футболки
                     </button>
-                    <button type="button" id="size-tab-zips" onclick="switchSizeTab('zips')" class="py-2.5 px-3 rounded-lg text-gray-400 hover:text-white text-xs sm:text-sm font-bold transition-all">
-                        Зипки / Худи S–2XL
+                    <button type="button" id="size-tab-sweatshirts" onclick="switchSizeTab('sweatshirts')" class="py-2 px-2 rounded-lg text-gray-400 hover:text-white text-xs font-bold transition-all">
+                        Свитшоты
+                    </button>
+                    <button type="button" id="size-tab-hoodies" onclick="switchSizeTab('hoodies')" class="py-2 px-2 rounded-lg text-gray-400 hover:text-white text-xs font-bold transition-all">
+                        Худи
+                    </button>
+                    <button type="button" id="size-tab-zips" onclick="switchSizeTab('zips')" class="py-2 px-2 rounded-lg text-gray-400 hover:text-white text-xs font-bold transition-all">
+                        Зипки
                     </button>
                 </div>
 
@@ -499,7 +501,7 @@
                     </div>
                 </div>
 
-                <!-- Таблица 2: Зипки / Худи -->
+                <!-- Таблица 2: Зипки -->
                 <div id="size-panel-zips" class="hidden">
                     <h3 class="text-xl sm:text-2xl font-black mb-1.5 text-center uppercase tracking-tight">Зипка LAST SHOT ZIP</h3>
                     <p class="text-xs text-gray-400 text-center mb-5">Плотная oversize-база • Все замеры указаны в сантиметрах</p>
@@ -550,6 +552,134 @@
                                     <td class="py-3 px-2.5 border-r border-[#333333] font-medium">69 см</td>
                                     <td class="py-3 px-2.5 border-r border-[#333333] font-medium">61 см</td>
                                     <td class="py-3 px-2.5 font-medium">62 см</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Таблица 3: Свитшоты стандарт -->
+                <div id="size-panel-sweatshirts" class="hidden">
+                    <h3 class="text-xl sm:text-2xl font-black mb-1.5 text-center uppercase tracking-tight">Свитшот стандарт</h3>
+                    <p class="text-xs text-gray-400 text-center mb-5">XS–2XL • Все замеры указаны в сантиметрах</p>
+
+                    <div class="overflow-x-auto rounded-xl border border-[#222222]">
+                        <table class="w-full text-center text-xs sm:text-sm border-collapse">
+                            <thead>
+                                <tr class="border-b border-[#333333] bg-[#111111]">
+                                    <th class="py-3.5 px-2.5 border-r border-[#333333] text-gray-400 font-bold uppercase text-[11px] tracking-wider">Размер</th>
+                                    <th class="py-3.5 px-2.5 border-r border-[#333333] text-red-400 font-bold uppercase text-[11px] tracking-wider">A (Длина)</th>
+                                    <th class="py-3.5 px-2.5 border-r border-[#333333] text-emerald-400 font-bold uppercase text-[11px] tracking-wider">B (Ширина)</th>
+                                    <th class="py-3.5 px-2.5 border-r border-[#333333] text-sky-400 font-bold uppercase text-[11px] tracking-wider">C (Рукав)</th>
+                                    <th class="py-3.5 px-2.5 text-purple-400 font-bold uppercase text-[11px] tracking-wider">D (Плечи)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-200">
+                                <tr class="border-b border-[#222222] bg-[#050505]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">XS</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">68 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">50 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">57 см</td>
+                                    <td class="py-3 px-2.5 font-medium">12 см</td>
+                                </tr>
+                                <tr class="border-b border-[#222222] bg-[#0a0a0a]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">S</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">68 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">53 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">61 см</td>
+                                    <td class="py-3 px-2.5 font-medium">13 см</td>
+                                </tr>
+                                <tr class="border-b border-[#222222] bg-[#050505]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">M</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">68 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">56 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">65 см</td>
+                                    <td class="py-3 px-2.5 font-medium">14 см</td>
+                                </tr>
+                                <tr class="border-b border-[#222222] bg-[#0a0a0a]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">L</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">69 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">58 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">65 см</td>
+                                    <td class="py-3 px-2.5 font-medium">15 см</td>
+                                </tr>
+                                <tr class="border-b border-[#222222] bg-[#050505]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">XL</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">69 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">58 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">65 см</td>
+                                    <td class="py-3 px-2.5 font-medium">16 см</td>
+                                </tr>
+                                <tr class="bg-[#0a0a0a]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">2XL</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">70 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">60 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">66 см</td>
+                                    <td class="py-3 px-2.5 font-medium">16 см</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Таблица 4: Худи стандарт -->
+                <div id="size-panel-hoodies" class="hidden">
+                    <h3 class="text-xl sm:text-2xl font-black mb-1.5 text-center uppercase tracking-tight">Худи стандарт</h3>
+                    <p class="text-xs text-gray-400 text-center mb-5">XS–2XL • Все замеры указаны в сантиметрах</p>
+
+                    <div class="overflow-x-auto rounded-xl border border-[#222222]">
+                        <table class="w-full text-center text-xs sm:text-sm border-collapse">
+                            <thead>
+                                <tr class="border-b border-[#333333] bg-[#111111]">
+                                    <th class="py-3.5 px-2.5 border-r border-[#333333] text-gray-400 font-bold uppercase text-[11px] tracking-wider">Размер</th>
+                                    <th class="py-3.5 px-2.5 border-r border-[#333333] text-red-400 font-bold uppercase text-[11px] tracking-wider">A (Длина)</th>
+                                    <th class="py-3.5 px-2.5 border-r border-[#333333] text-emerald-400 font-bold uppercase text-[11px] tracking-wider">B (Ширина)</th>
+                                    <th class="py-3.5 px-2.5 border-r border-[#333333] text-sky-400 font-bold uppercase text-[11px] tracking-wider">C (Рукав)</th>
+                                    <th class="py-3.5 px-2.5 text-purple-400 font-bold uppercase text-[11px] tracking-wider">D (Плечи)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-200">
+                                <tr class="border-b border-[#222222] bg-[#050505]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">XS</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">64 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">50 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">62 см</td>
+                                    <td class="py-3 px-2.5 font-medium">12 см</td>
+                                </tr>
+                                <tr class="border-b border-[#222222] bg-[#0a0a0a]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">S</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium text-gray-500">—</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium text-gray-500">—</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium text-gray-500">—</td>
+                                    <td class="py-3 px-2.5 font-medium text-gray-500">—</td>
+                                </tr>
+                                <tr class="border-b border-[#222222] bg-[#050505]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">M</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">68 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">54 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">64 см</td>
+                                    <td class="py-3 px-2.5 font-medium">13 см</td>
+                                </tr>
+                                <tr class="border-b border-[#222222] bg-[#0a0a0a]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">L</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">70 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">56 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">65 см</td>
+                                    <td class="py-3 px-2.5 font-medium">13.5 см</td>
+                                </tr>
+                                <tr class="border-b border-[#222222] bg-[#050505]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">XL</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">71 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">58 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">66 см</td>
+                                    <td class="py-3 px-2.5 font-medium">13.5 см</td>
+                                </tr>
+                                <tr class="bg-[#0a0a0a]">
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-black text-white text-base bg-[#111111]">2XL</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">72 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">60 см</td>
+                                    <td class="py-3 px-2.5 border-r border-[#333333] font-medium">67 см</td>
+                                    <td class="py-3 px-2.5 font-medium">14 см</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -714,6 +844,41 @@
                 sizes: ['S', 'M', 'L', 'XL', '2XL'],
                 folder: 'last_shot_zip',
                 images: ['1.jpg', '2.jpg', '3.jpg', '4.jpg']
+            },
+            {
+                id: 'vas-zametili',
+                category: 'sweatshirts',
+                categoryLabel: 'СВИТШОТЫ',
+                name: 'ВАС ЗАМЕТИЛИ Свитшот',
+                price: 1749,
+                material: '80% хлопок',
+                sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'],
+                folder: 'vas_zametili',
+                images: ['1.jpg', '2.jpg']
+            },
+            {
+                id: 'sometimes-you-need',
+                category: 'sweatshirts',
+                categoryLabel: 'СВИТШОТЫ',
+                name: 'Sometimes You Need To Let It All Out Свитшот',
+                price: 1690,
+                material: '80% хлопок',
+                sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'],
+                folder: 'sometimes_you_need',
+                images: ['1.jpg', '2.jpg']
+            },
+            {
+                id: 'ever-dream-hoodie',
+                category: 'hoodies',
+                categoryLabel: 'ХУДИ',
+                badge: '2 ВЕРСИИ',
+                name: 'Ever Dream This Man? Худи (2 версии)',
+                description: 'Две версии чёрного худи на выбор: классическая с чистым передом и с принтом улыбки на груди. На спине — принт Ever Dream This Man?.',
+                price: 1749,
+                material: '80% хлопок',
+                sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'],
+                folder: 'ever_dream_hoodie',
+                images: ['1.jpg', '2.jpg', '3.jpg', '4.jpg']
             }
         ];
 
@@ -740,27 +905,22 @@
         }
 
         function updateCounters() {
-            const totalCount = PRODUCTS.length;
-            const tshirtCount = PRODUCTS.filter(p => p.category === 'tshirts').length;
-            const zipCount = PRODUCTS.filter(p => p.category === 'zips').length;
-
-            document.getElementById('count-all').textContent = totalCount;
-            document.getElementById('count-tshirts').textContent = tshirtCount;
-            document.getElementById('count-zips').textContent = zipCount;
+            document.getElementById('count-all').textContent = PRODUCTS.length;
+            document.getElementById('count-tshirts').textContent = PRODUCTS.filter(p => p.category === 'tshirts').length;
+            document.getElementById('count-sweatshirts').textContent = PRODUCTS.filter(p => p.category === 'sweatshirts').length;
+            document.getElementById('count-hoodies').textContent = PRODUCTS.filter(p => p.category === 'hoodies').length;
+            document.getElementById('count-zips').textContent = PRODUCTS.filter(p => p.category === 'zips').length;
         }
 
         function setCategoryFilter(category) {
             activeCategory = category;
 
-            const filterIds = ['all', 'tshirts', 'zips'];
-            filterIds.forEach(id => {
+            ['all', 'tshirts', 'sweatshirts', 'hoodies', 'zips'].forEach(id => {
                 const btn = document.getElementById(`filter-${id}`);
                 if (!btn) return;
-                if (id === category) {
-                    btn.className = 'filter-btn px-2.5 sm:px-5 py-2.5 rounded-xl bg-white text-black border border-white text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center';
-                } else {
-                    btn.className = 'filter-btn px-2.5 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center';
-                }
+                btn.className = id === category
+                    ? 'filter-btn px-3 sm:px-5 py-2.5 rounded-xl bg-white text-black border border-white text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center'
+                    : 'filter-btn px-3 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center';
             });
 
             renderProducts();
@@ -794,7 +954,7 @@
                                 <path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
                             </svg>
                         </div>
-                        <h3 class="text-lg font-black uppercase tracking-tight mb-1">Зипки скоро в дропе</h3>
+                        <h3 class="text-lg font-black uppercase tracking-tight mb-1">Скоро в дропе</h3>
                         <p class="text-sm text-gray-500 mb-5">Следи за обновлениями каталога или напиши в Telegram для предзаказа.</p>
                         <button type="button" onclick="setCategoryFilter('all')" class="px-5 py-2.5 rounded-xl bg-white text-black text-xs font-bold uppercase tracking-wider hover:bg-gray-200 transition-colors">
                             Показать все товары
@@ -812,12 +972,11 @@
                 const photoCaption = PHOTO_LABELS[currentIdx] || `Фото ${currentIdx + 1}`;
                 const orderHref = buildOrderUrl(product, currentSize);
                 const formattedPrice = formatPrice(product.price);
+                const sizeRange = `${product.sizes[0]}-${product.sizes[product.sizes.length - 1]}`;
 
                 return `
                 <article class="product-card rounded-2xl overflow-hidden flex flex-col fade-in p-1.5" style="animation-delay: ${index * 0.08}s">
-                    <!-- Галерея товара -->
                     <div class="relative aspect-square rounded-t-xl overflow-hidden bg-[#050505] group">
-                        <!-- Верхние бейджи -->
                         <div class="absolute top-3.5 left-3.5 z-10 flex flex-wrap gap-2 pointer-events-none">
                             <span class="bg-[#111418]/90 backdrop-blur border border-sky-200/20 text-white text-[10px] font-bold px-2.5 py-1 rounded-md shadow-lg uppercase tracking-wider">${product.categoryLabel}</span>
                             ${product.badge
@@ -826,14 +985,12 @@
                             }
                         </div>
 
-                        <!-- Кнопка открытия на весь экран -->
                         <button type="button" onclick="openLightbox('${product.id}')" title="Открыть фото крупно" aria-label="Открыть фото крупно" class="absolute top-3.5 right-3.5 z-10 bg-[#111111]/90 backdrop-blur border border-[#333333] p-2.5 rounded-xl text-white hover:bg-white hover:text-black transition-all shadow-lg active:scale-95">
                             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
                             </svg>
                         </button>
 
-                        <!-- Главное изображение -->
                         <img
                             id="main-img-${product.id}"
                             src="${currentSrc}"
@@ -843,7 +1000,6 @@
                             class="w-full h-full object-cover cursor-zoom-in transition-transform duration-500 group-hover:scale-105"
                         >
 
-                        <!-- Стрелки переключения фото -->
                         <button type="button" onclick="prevImage('${product.id}')" aria-label="Предыдущее фото" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full bg-[#111111]/85 backdrop-blur border border-[#333333] text-white hover:bg-white hover:text-black transition-all z-10 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 shadow-lg active:scale-90">
                             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                 <path d="M15 18l-6-6 6-6"/>
@@ -855,14 +1011,12 @@
                             </svg>
                         </button>
 
-                        <!-- Счетчик фото снизу слева -->
                         <div class="absolute bottom-3.5 left-3.5 z-10 bg-[#111111]/90 backdrop-blur border border-[#333333] px-3 py-1.5 rounded-lg shadow-lg flex items-center gap-2 pointer-events-none">
                             <span class="text-white text-[11px] font-bold tracking-widest"><span id="counter-${product.id}">${currentIdx + 1}</span>/${product.images.length}</span>
                             <span id="caption-${product.id}" class="text-gray-400 text-[10px] font-medium">• ${photoCaption}</span>
                         </div>
                     </div>
 
-                    <!-- Полоса миниатюр -->
                     <div class="p-3 bg-[#0a0a0a] border-b border-[#1f1f1f]">
                         <div class="flex gap-2 overflow-x-auto scrollbar-hide">
                             ${product.images.map((img, i) => `
@@ -873,7 +1027,6 @@
                         </div>
                     </div>
 
-                    <!-- Информация и заказ -->
                     <div class="p-4 sm:p-6 flex-1 flex flex-col bg-[#0a0a0a] rounded-b-xl">
                         <div class="flex justify-between items-start gap-3 mb-4">
                             <div>
@@ -885,7 +1038,7 @@
 
                         <div class="flex flex-wrap gap-2 text-xs text-gray-400 ${product.description ? 'mb-4' : 'mb-6'} font-medium">
                             <span class="bg-[#111111] border border-[#222222] px-3 py-1.5 rounded-lg">${product.preorder ? 'Кастом' : 'Материал'}: <span class="text-white font-semibold">${product.material}</span></span>
-                            <span class="bg-[#111111] border border-[#222222] px-3 py-1.5 rounded-lg">Размеры: <span class="text-white font-semibold">S-2XL</span></span>
+                            <span class="bg-[#111111] border border-[#222222] px-3 py-1.5 rounded-lg">Размеры: <span class="text-white font-semibold">${sizeRange}</span></span>
                             ${product.preorder ? `<span class="bg-red-500/10 border border-red-500/25 text-red-400 px-3 py-1.5 rounded-lg font-bold">Предзаказ</span>` : ''}
                         </div>
 
@@ -901,7 +1054,7 @@
                                 <span class="text-[11px] text-gray-400 font-bold uppercase tracking-widest">Выбран: <span id="size-label-${product.id}" class="text-white">${currentSize}</span></span>
                             </div>
 
-                            <div class="grid grid-cols-5 gap-2 mb-3.5">
+                            <div class="grid ${product.sizes.length === 6 ? 'grid-cols-6' : 'grid-cols-5'} gap-2 mb-3.5">
                                 ${product.sizes.map(size => `
                                     <button type="button" onclick="selectSize('${product.id}', '${size}')" id="btn-${product.id}-${size}" class="size-btn py-2.5 sm:py-3 rounded-xl border border-[#333333] text-xs sm:text-sm text-gray-300 font-semibold hover:border-gray-400 active:scale-95 ${size === currentSize ? 'active' : ''}">
                                         ${size}
@@ -909,21 +1062,12 @@
                                 `).join('')}
                             </div>
 
-                            ${product.category === 'tshirts' ? `
-                                <button type="button" onclick="openSizeGuide('tshirts')" class="text-xs text-gray-500 hover:text-sky-200 inline-flex items-center gap-1.5 mb-5 py-1 transition-colors uppercase tracking-widest font-bold">
-                                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M4 9h16v6H4zm0 0v-2a2 2 0 012-2h12a2 2 0 012 2v2M8 9v6M12 9v6M16 9v6"/>
-                                    </svg>
-                                    <span>Таблица размеров</span>
-                                </button>
-                            ` : `
-                                <button type="button" onclick="openSizeGuide('zips')" class="text-xs text-gray-500 hover:text-sky-200 inline-flex items-center gap-1.5 mb-5 py-1 transition-colors uppercase tracking-widest font-bold">
-                                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M4 9h16v6H4zm0 0v-2a2 2 0 012-2h12a2 2 0 012 2v2M8 9v6M12 9v6M16 9v6"/>
-                                    </svg>
-                                    <span>Таблица размеров зипки</span>
-                                </button>
-                            `}
+                            <button type="button" onclick="openSizeGuide('${product.category}')" class="text-xs text-gray-500 hover:text-sky-200 inline-flex items-center gap-1.5 mb-5 py-1 transition-colors uppercase tracking-widest font-bold">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 9h16v6H4zm0 0v-2a2 2 0 012-2h12a2 2 0 012 2v2M8 9v6M12 9v6M16 9v6"/>
+                                </svg>
+                                <span>Таблица размеров</span>
+                            </button>
 
                             <a id="order-link-${product.id}" href="${orderHref}" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 sm:py-4 px-4 rounded-xl bg-[#24A1DE] hover:bg-[#1d8ec5] active:scale-[0.98] text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2.5 shadow-lg shadow-[#24A1DE]/25 transition-all">
                                 <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
@@ -938,7 +1082,6 @@
             }).join('');
         }
 
-        // Количество фото отзывов в папке reviews/ (1.jpg ... N.jpg)
         const REVIEWS_COUNT = 12;
         const REVIEWS_ITEMS = Array.from({ length: REVIEWS_COUNT }, (_, i) => ({
             index: i,
@@ -946,7 +1089,7 @@
             valid: true
         }));
 
-        let lightboxMode = 'product'; // 'product' | 'review'
+        let lightboxMode = 'product';
         let lightboxReviewIndex = 0;
 
         function handleMissingReview(idx) {
@@ -1091,24 +1234,19 @@
         }
 
         function switchSizeTab(tab) {
-            const tshirtBtn = document.getElementById('size-tab-tshirts');
-            const zipBtn = document.getElementById('size-tab-zips');
-            const tshirtPanel = document.getElementById('size-panel-tshirts');
-            const zipPanel = document.getElementById('size-panel-zips');
+            ['tshirts', 'sweatshirts', 'hoodies', 'zips'].forEach(id => {
+                const btn = document.getElementById(`size-tab-${id}`);
+                const panel = document.getElementById(`size-panel-${id}`);
+                if (!btn || !panel) return;
 
-            if (!tshirtBtn || !zipBtn || !tshirtPanel || !zipPanel) return;
-
-            if (tab === 'zips') {
-                zipBtn.className = 'py-2.5 px-3 rounded-lg bg-white text-black text-xs sm:text-sm font-bold transition-all';
-                tshirtBtn.className = 'py-2.5 px-3 rounded-lg text-gray-400 hover:text-white text-xs sm:text-sm font-bold transition-all';
-                zipPanel.classList.remove('hidden');
-                tshirtPanel.classList.add('hidden');
-            } else {
-                tshirtBtn.className = 'py-2.5 px-3 rounded-lg bg-white text-black text-xs sm:text-sm font-bold transition-all';
-                zipBtn.className = 'py-2.5 px-3 rounded-lg text-gray-400 hover:text-white text-xs sm:text-sm font-bold transition-all';
-                tshirtPanel.classList.remove('hidden');
-                zipPanel.classList.add('hidden');
-            }
+                if (id === tab) {
+                    btn.className = 'py-2 px-2 rounded-lg bg-white text-black text-xs font-bold transition-all';
+                    panel.classList.remove('hidden');
+                } else {
+                    btn.className = 'py-2 px-2 rounded-lg text-gray-400 hover:text-white text-xs font-bold transition-all';
+                    panel.classList.add('hidden');
+                }
+            });
         }
 
         const HEIGHT_RECOMMENDATIONS = [
@@ -1277,7 +1415,6 @@
             }
         });
 
-        // Атмосферный снегопад на canvas (с учётом prefers-reduced-motion, ресайза и visibilitychange)
         function initSnowfall() {
             const canvas = document.getElementById('snow-canvas');
             if (!canvas) return;
