@@ -233,13 +233,13 @@
     <section class="max-w-6xl mx-auto px-3 sm:px-4 mt-7 sm:mt-8 mb-7 sm:mb-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3.5 border-b border-sky-200/10 pb-4 relative z-10">
         <div class="flex flex-wrap gap-2 sm:gap-2.5 w-full sm:w-auto" id="filter-bar">
             <button type="button" onclick="setCategoryFilter('all')" id="filter-all" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl bg-white text-black border border-white text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
-                Все (<span id="count-all">11</span>)
+                Все (<span id="count-all">12</span>)
             </button>
             <button type="button" onclick="setCategoryFilter('tshirts')" id="filter-tshirts" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
                 Футболки (<span id="count-tshirts">7</span>)
             </button>
             <button type="button" onclick="setCategoryFilter('sweatshirts')" id="filter-sweatshirts" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
-                Свитшоты (<span id="count-sweatshirts">2</span>)
+                Свитшоты (<span id="count-sweatshirts">3</span>)
             </button>
             <button type="button" onclick="setCategoryFilter('hoodies')" id="filter-hoodies" class="filter-btn px-3 sm:px-5 py-2.5 rounded-xl border border-[#2a3138] bg-[#0a0a0a] text-gray-400 hover:text-white hover:border-sky-200/35 text-[11px] sm:text-sm font-bold whitespace-nowrap transition-all text-center">
                 Худи (<span id="count-hoodies">1</span>)
@@ -249,7 +249,7 @@
             </button>
         </div>
         <div class="text-[11px] sm:text-xs font-bold text-gray-500 uppercase tracking-widest">
-            Позиций в каталоге: <span id="visible-count" class="text-white">11</span>
+            Позиций в каталоге: <span id="visible-count" class="text-white">12</span>
         </div>
     </section>
 
@@ -846,12 +846,23 @@
                 images: ['1.jpg', '2.jpg', '3.jpg', '4.jpg']
             },
             {
+                id: 'hypergamy-sweatshirt',
+                category: 'sweatshirts',
+                categoryLabel: 'СВИТШОТЫ',
+                name: 'Свитшот Hypergamy',
+                price: 1659,
+                material: '90% хлопок',
+                sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'],
+                folder: 'hypergamy_sweatshirt',
+                images: ['1.jpg', '2.jpg', '3.jpg']
+            },
+            {
                 id: 'vas-zametili',
                 category: 'sweatshirts',
                 categoryLabel: 'СВИТШОТЫ',
                 name: 'ВАС ЗАМЕТИЛИ Свитшот',
-                price: 1749,
-                material: '80% хлопок',
+                price: 1799,
+                material: '90% хлопок',
                 sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'],
                 folder: 'vas_zametili',
                 images: ['1.jpg', '2.jpg']
@@ -861,7 +872,7 @@
                 category: 'sweatshirts',
                 categoryLabel: 'СВИТШОТЫ',
                 name: 'Sometimes You Need To Let It All Out Свитшот',
-                price: 1690,
+                price: 1799,
                 material: '80% хлопок',
                 sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'],
                 folder: 'sometimes_you_need',
