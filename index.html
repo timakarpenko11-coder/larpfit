@@ -196,7 +196,7 @@
                             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-300 opacity-75"></span>
                             <span class="relative inline-flex rounded-full h-2 w-2 bg-sky-400"></span>
                         </span>
-                        <span class="text-[9px] sm:text-[10px] font-bold text-sky-200 tracking-wider uppercase truncate">❄️ В НАЛИЧИИ • ОТПРАВКА ЗА 24 ЧАСА (UA / ЕС)</span>
+                        <span class="text-[9px] sm:text-[10px] font-bold text-sky-200 tracking-wider uppercase truncate">❄️ В НАЛИЧИИ 24 ЧАСА • ПОД ЗАКАЗ 5 РАБ. ДНЕЙ</span>
                     </div>
                     <h2 class="text-lg sm:text-2xl font-black uppercase tracking-tight leading-tight mb-1">LARPFIT ARCHIVE • WINTER EDITION</h2>
                     <p class="text-xs sm:text-sm text-gray-300/90 max-w-xl leading-relaxed">
@@ -324,7 +324,7 @@
         <div class="space-y-3" id="faq-list">
             <div class="border border-[#1f2428] bg-[#0a0a0a]/95 rounded-2xl overflow-hidden transition-colors hover:border-sky-200/25">
                 <button type="button" onclick="toggleFaq(0)" class="w-full px-5 sm:px-6 py-4 sm:py-5 flex items-center justify-between gap-4 text-left">
-                    <span class="text-sm sm:text-base font-bold text-white">Доставка и отправка (Украина & ЕС)</span>
+                    <span class="text-sm sm:text-base font-bold text-white">Оплата, сроки и доставка (Украина & ЕС)</span>
                     <span id="faq-icon-0" class="w-8 h-8 rounded-lg bg-[#111418] border border-sky-200/15 flex items-center justify-center text-gray-400 transition-transform duration-200 flex-shrink-0">
                         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                             <path d="M12 5v14M5 12h14"/>
@@ -332,7 +332,8 @@
                     </span>
                 </button>
                 <div id="faq-body-0" class="hidden px-5 sm:px-6 pb-5 pt-0 text-xs sm:text-sm text-gray-400 leading-relaxed border-t border-[#161a1e]">
-                    <p class="pt-4"><span class="text-white font-semibold">Отправка в течение 24 часов</span>, если выбранный товар и размер есть в наличии (Новая Почта по Украине).</p>
+                    <p class="pt-4"><span class="text-white font-semibold">В наличии:</span> предоплата <span class="text-white font-semibold">150 ₴</span>, остальное при получении. Отправляем в течение 24 часов Новой Почтой.</p>
+                    <p class="mt-2"><span class="text-white font-semibold">Под заказ:</span> вещи ещё нет, делаем её для тебя. Полная предоплата, изготовление <span class="text-white font-semibold">5 рабочих дней</span>, потом отправка.</p>
                     <p class="mt-2"><span class="text-white font-semibold">Доставка в страны ЕС:</span> также отправляем заказы по Европе — сроки и стоимость доставки в вашу страну уточняйте при заказе у <a href="https://t.me/plastelin15" target="_blank" rel="noopener noreferrer" class="text-[#24A1DE] hover:underline font-semibold">@plastelin15</a>.</p>
                 </div>
             </div>
@@ -347,7 +348,7 @@
                     </span>
                 </button>
                 <div id="faq-body-1" class="hidden px-5 sm:px-6 pb-5 pt-0 text-xs sm:text-sm text-gray-400 leading-relaxed border-t border-[#161a1e]">
-                    <p class="pt-4"><span class="text-white font-semibold">LAST SHOT ZIP</span> создаётся по индивидуальному предзаказу на плотной oversize-базе с глубоким капюшоном.</p>
+                    <p class="pt-4"><span class="text-white font-semibold">LAST SHOT ZIP</span> создаётся по индивидуальному предзаказу на плотной oversize-базе с глубоким капюшоном. Предоплата полная.</p>
                     <p class="mt-2">Брызги — ручная роспись профессиональным акрилом индивидуально под клиента (<span class="text-white font-semibold">1 of 1</span>). Точные сроки изготовления и отправки уточняются при оформлении заказа у <a href="https://t.me/plastelin15" target="_blank" rel="noopener noreferrer" class="text-[#24A1DE] hover:underline font-semibold">@plastelin15</a>.</p>
                 </div>
             </div>
@@ -779,6 +780,19 @@
         };
         const COMBO_PRICE = 1649; // обычная цена комбо
 
+        // Условия оплаты: показываются в карточке и уходят в текст заказа
+        function getTerms(product) {
+            if (product.inStock) {
+                return { inStock: true, label: 'В наличии', pay: 'Предоплата 150 ₴, остальное при получении', time: 'Отправим за 24 часа' };
+            }
+            return {
+                inStock: false,
+                label: 'Под заказ',
+                pay: 'Полная предоплата',
+                time: product.preorder ? 'Срок скажем при заказе' : 'Сделаем за 5 рабочих дней'
+            };
+        }
+
         function isSaleActive() {
             return Date.now() < SALE.end.getTime();
         }
@@ -792,6 +806,7 @@
         const PRODUCTS = [
             {
                 id: 'hypergamy-white',
+                inStock: true, // есть в наличии; у остальных вещей этой строки нет, они под заказ
                 category: 'tshirts',
                 categoryLabel: 'ФУТБОЛКИ',
                 name: 'Футболка HYPERGAMY white',
@@ -978,7 +993,8 @@
             const formattedPrice = formatPrice(getPrice(product));
             const titleLine = product.subtitle ? `${product.name} (${product.subtitle})` : product.name;
             const saleNote = isSaleActive() ? ` (−${SALE.percent}%, было ${formatPrice(product.price)} ₴)` : '';
-            const preorderNote = product.preorder ? '\nФормат: Предзаказ (1 of 1)' : '';
+            const terms = getTerms(product);
+            const preorderNote = `${product.preorder ? '\nФормат: Предзаказ (1 of 1)' : ''}\n${terms.label}: ${terms.pay.toLowerCase()}`;
             const text = `Привет! Хочу заказать:\n\nТовар: ${titleLine}\nРазмер: ${size}\nЦена: ${formattedPrice} ₴${saleNote}${preorderNote}`;
             return `https://t.me/${TELEGRAM_USERNAME}?text=${encodeURIComponent(text)}`;
         }
@@ -1021,6 +1037,7 @@
                 const photoCaption = PHOTO_LABELS[currentIdx] || `Фото ${currentIdx + 1}`;
                 const orderHref = buildOrderUrl(product, currentSize);
                 const formattedPrice = formatPrice(getPrice(product));
+                const terms = getTerms(product);
                 const sizeRange = `${product.sizes[0]}-${product.sizes[product.sizes.length - 1]}`;
 
                 return `
@@ -1121,6 +1138,14 @@
                                 </svg>
                                 <span>Таблица размеров</span>
                             </button>
+
+                            <div class="mb-3.5 px-3.5 py-3 rounded-xl border ${terms.inStock ? 'bg-emerald-400/10 border-emerald-400/30' : 'bg-[#111111] border-[#222222]'} flex items-start gap-2.5">
+                                <span class="mt-1 h-2 w-2 rounded-full flex-shrink-0 ${terms.inStock ? 'bg-emerald-400' : 'bg-amber-400'}"></span>
+                                <div class="text-xs leading-relaxed">
+                                    <div class="font-bold ${terms.inStock ? 'text-emerald-300' : 'text-white'}">${terms.label}. ${terms.time}</div>
+                                    <div class="text-gray-400">${terms.pay}${terms.inStock ? '. Свой размер уточни в чате' : ''}</div>
+                                </div>
+                            </div>
 
                             <a id="order-link-${product.id}" href="${orderHref}" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 sm:py-4 px-4 rounded-xl bg-[#24A1DE] hover:bg-[#1d8ec5] active:scale-[0.98] text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2.5 shadow-lg shadow-[#24A1DE]/25 transition-all">
                                 <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
